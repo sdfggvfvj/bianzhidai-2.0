@@ -33,14 +33,17 @@ Hope you will enjoy it! ٩(◕‿◕｡)۶
 
 Xiaoyuan Gao(CN) is a Rotterdam-based freelance graphic designer, image-maker, type designer and the initiator of “notyourtype foundry”. She loves experimenting with unconventional approaches to type design and typesetting. She sees type design (making custom characters into a font file) as making a tool for typing, just like a customised typewriter. She also enjoys creating visuals out of found images , which allows her to combine typography and imagery in playful ways. 
 
+## Copyright ©️
+Copyright © [year] Xiaoyuan Gao / [notyourtypefoundry](https://notyourtype.nl). All rights reserved except as granted by the license below.
+
+## Design & Production ✏️
+Bianzhidai is designed, produced and published by Xiaoyuan Gao at [notyourtypefoundry](https://notyourtype.nl), the sole owner and copyright holder of the typeface.
+
+## Distribution 💿
+Also distributed by [Velvetyne Type Foundry](https://velvetyne.fr/).
+
 ## License ⚡
-Bianzhidai is under Free To Use BUT Be Nice License, version 1.1.
-
-## Publisher 💿
-[Velvetyne Type Foundry](https://velvetyne.fr/)
-
-## Co-publisher 💿 💿
-[notyourtype foundry](https://notyourtype.nl)
+Bianzhidai is licensed by notyourtypefoundry under the Free To Use BUT Be Nice License, version 1.1.
 
 ## Download & Install
 
